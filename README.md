@@ -9,7 +9,7 @@
   </a>
 </div>
 
-I'm an AI engineer and Columbia Computer Science graduate. I build agentic software that takes real actions, ML systems with honest evaluation, and the backends that keep them correct when things go wrong.
+I'm an AI-native software engineer and Columbia Computer Science graduate. I build agentic software that takes real actions, ML systems with honest evaluation, and the backends that keep them correct when things go wrong.
 
 I was an AI/ML Fellow with Break Through Tech AI at Cornell Tech, built ML models for satellite radar imagery at Ursa Space Systems, and now help train computer-use agents at Mercor.
 
