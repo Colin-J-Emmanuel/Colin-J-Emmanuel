@@ -45,8 +45,8 @@ A DreamBooth-style LoRA fine-tune that keeps one character recognizable across s
 - **Stack:** Python · PyTorch · Stable Diffusion XL · Diffusers · LoRA · CLIP · DINOv2 · SFace
 - **Highlights:** Identity score from 0.545 to 0.809 with the adapter, with scene fidelity nearly unchanged. Found that whole-frame and CLIP metrics gave the wrong answer; a face-recognition metric reversed the conclusion.
 
-### [MagicStream](https://github.com/Colin-J-Emmanuel/magicstream): AI-ranked movie streaming
-[Live demo](https://magicstream-eight.vercel.app) · [Case study](https://colin-j-emmanuel.vercel.app/projects/magicstream)
+### [Fivelights](https://github.com/Colin-J-Emmanuel/fivelights): AI-ranked movie streaming
+[Live demo](https://fivelights.vercel.app/) · [Case study](https://colin-j-emmanuel.vercel.app/projects/magicstream)
 
 An LLM ranks every review once, at write time, so browsing and recommendations never wait on a model.
 
